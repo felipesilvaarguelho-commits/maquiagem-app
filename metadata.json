@@ -1,0 +1,6 @@
+
+{
+  "name": "Carnaval Glam Tech",
+  "description": "O guia definitivo de maquiagem e estilo carnavalesco por Sophia Zuck. Luxo, tecnologia e brilho em um só lugar.",
+  "requestFramePermissions": ["camera", "microphone"]
+}
